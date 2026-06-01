@@ -1,0 +1,247 @@
+/* 
+DISEÑO DE COMPONENTES
+*/
+
+:root {
+
+  /* COLORES */
+
+  --primary: #4D3247;
+  --accent: #F5A261;
+  --text: #2A1826;
+  --bg: #fcfeff;
+
+
+  /* TIPOGRAFÍA */
+
+  --font-title: 'Fraunces', serif;
+  --font-body: 'Nunito', sans-serif;
+
+  --text-lg: 3rem;
+  --text-md: 1rem;
+  --text-sm: 0.8rem;
+
+  /* SPACING */
+
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 32px;
+
+}
+
+
+/* 
+ESTILOS GLOBALES
+*/
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg);
+  color: ;
+
+  margin: 0;
+  padding: var(--space-lg);
+
+  line-height: 1.6;
+}
+
+section {
+  margin-top: var(--space-lg);
+}
+
+h1,
+h2 {
+  font-family: var(--font-title);
+}
+
+h1 {
+  font-size: var(--text-lg);
+}
+
+p {
+  font-size: var(--text-md);
+}
+
+small {
+  font-size: var(--text-sm);
+}
+
+
+/* 
+  COLORES
+ */
+
+.colors {
+  display: flex;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.color-card {
+  width: 140px;
+  height: 140px;
+
+  padding: var(--space-md);
+
+  border-radius: 16px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.primary {
+  background-color: #ff5700;
+  color: white;
+}
+
+.accent {
+  background-color: #fdecda;
+  color: rgb(0, 0, 0);
+}
+
+.dark {
+  background-color: #2A1826;
+  color: white;
+}
+
+.light {
+  background-color: white;
+  border: 1px solid #d1d5db;
+}
+
+
+/* 
+BOTÓN
+ */
+
+.btn {
+  background-color: #ff5700;
+  color: white;;
+  color: white;
+
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+  font-weight: bold;
+
+  padding: var(--space-md);
+
+  border: none;
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  transition: opacity 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+/*
+CARD
+ */
+
+.card {
+  background-color: white;
+
+  padding: var(--space-lg);
+
+  border-radius: 16px;
+
+  border: 1px solid #d1d5db;
+
+  max-width: 400px;
+}
+
+
+/* 
+INPUT
+*/
+
+.input {
+  padding: var(--space-md);
+
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+
+  width: 300px;
+}
+
+.input:focus {
+  outline: 2px solid var(--primary);
+}
+
+
+/* 
+BADGE
+*/
+
+.badge {
+  background-color: #ff5700;
+  color: white;;
+
+  color: white;
+
+  padding: 6px 12px;
+
+  border-radius: 999px;
+
+  font-size: var(--text-sm);
+
+  margin-right: var(--space-sm);
+}
+
+
+/* 
+NAVBAR
+*/
+
+.navbar {
+  display: flex;
+
+  gap: var(--space-lg);
+
+  background-color: white;
+
+  padding: var(--space-md);
+
+  border-radius: 8px;
+}
+
+.navbar a {
+  color: var(--text);
+
+  text-decoration: none;
+
+  font-weight: bold;
+}
+
+
+/* 
+AVATAR
+ */
+
+.avatar-card {
+  background-color: white;
+
+  padding: var(--space-lg);
+
+  border-radius: 16px;
+
+  border: 1px solid #d1d5db;
+
+  max-width: 250px;
+
+  text-align: center;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+
+  border-radius: 50%;
+}
